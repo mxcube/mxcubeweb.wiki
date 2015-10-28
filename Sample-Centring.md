@@ -26,3 +26,4 @@ The user clicks the corresponding button and a ```PUT``` request is made to ```/
 
 #### Issues
 * To be determine: the autocentring result has an offset, it locates the centre of the loop in the corner of the axis, not sure where it cames from, image dimension? pixelsPerMm? ...
+* Add links to mxcube3 code (PR not done yet)
