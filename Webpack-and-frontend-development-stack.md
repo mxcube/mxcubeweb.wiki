@@ -139,6 +139,47 @@ with webpack by default, but it can be solved with this magic.
     ]
 ```
 
-This plugin is a standard webpack plugin; it allows to make modules with dependency on jQuery that assume
-jQuery is always available to be made compatible with webpack. Everytime `$`, `jQuery` or `window.jQuery`
-is seen in a file, webpack adds the corresponding require/import automatically. This was added for `x-editable` dependency.
+This plugin is a standard webpack plugin; this makes modules with dependency on jQuery that assume jQuery is already loaded and available in global namespace to be made compatible with webpack. Everytime `$`, `jQuery` or `window.jQuery` is seen in a file, webpack adds the corresponding require/import automatically. This was added for `x-editable` dependency.
+
+## latest addition to webpack.config.js: proxy feature
+
+While working with frontend stuff, at some point AJAX calls or WebSocket connections need to be tested.
+In this case, *webpack-dev-server* is not enough because it doesn't know how to deal with requests, it is
+only there to serve produced bundles.
+
+Then the proxy feature comes handy: *webpack-dev-server* can forward requests to another server. In the
+case of MXCuBE it allows to have the Flask development server (back-end) on a beamline, for example,
+receiving and replying to all requests while continuing to work on the frontend at the same time, without
+the need to generate a production bundle.
+
+```
+devServer: {
+        proxy: {
+            '/mxcube/api/*': {
+                target: backend_server,
+                secure: false,
+                ws: true
+            },
+        },
+    },
+```
+
+The `backend_server` variable is used ; it contains the address of the backend server. The backend_server
+is initialized at the very beginning of the config script:
+
+```
+var backend_server = require('./backend_server.js');
+```
+
+This allows to keep `webpack.config.js` clean in git, the only file that is not under version control is
+`backend_server.js` as it changes over time and between different institutes:
+
+```
+module.exports = "http://aelita:8081"
+```
+
+
+
+
+
+
