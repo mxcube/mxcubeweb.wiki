@@ -37,3 +37,108 @@ Babel ships with built-in support for JSX. It replaces completely the need for f
 ### React hot loader
 
 React Hot Loader works with webpack-dev-server with hot reloading enabled. It keeps React components mounted, preserving the state, when JSX file is changed. It is very comfortable while developing, since edits are immediately in effect.
+
+## webpack.config.js step by step
+
+Here is the webpack configuration file in use with MXCuBE 3, with detailed information regarding
+each part of the config. The configuration file format is Javascript:
+
+```
+var webpack = require("webpack");
+var path = require("path");
+
+var config = {
+    entry: 'main.jsx',
+    output: {
+        path: path.resolve(__dirname, 'mxcube3','static'),
+        filename: 'bundle.js', 
+        publicPath: '' 
+    },
+    resolve: {
+        root: path.resolve(__dirname, 'mxcube3/ui'),
+        extensions: ['', '.js', '.jsx']
+    },
+```
+
+`entry` is the main file that webpack will read when producing output. In this case, it is set to
+`main.jsx` in `mxcube3/ui` directory. `__dirname` is a global variable pointing to the directory
+where `webpack.config.js` is located. The `resolve` part of the config tells webpack where to find
+MXCuBE files in particular.
+The `output` section indicates which file should be produced, in this case `bundle.js` (default name),
+and where: `mxcube3/static`.
+
+The following section is loaders configuration:
+
+```
+    module: {
+        loaders: [
+            {
+                test: /\.css$/,
+                loader: "style-loader!css-loader"
+            },
+```
+
+This is to add .css files support to webpack; doing `require("mycssfile.css");` (or ES6: `import "mycssfile.css"`) will work transparently.
+
+```
+            {
+                test: /\.jsx?$/,
+                exclude: /node_modules/,
+                loaders: ['react-hot', 'babel']
+            },
+```
+
+`.jsx` and `.js` files will go through babel, then React hot loader. So ES6 JS code is transformed to ES5,
+JSX is transformed into JS and, if there are React components, React hot loader will do its magic in order
+to enable the Hot Reloading feature. `node_modules` directory is excluded, not to parse all files over there
+(more on this later).
+
+```
+            {
+                test: /\.(jpe?g|png|gif)$/i,
+                loaders: [
+                    'url?limit=8192',
+                    'img'
+                ]
+            },
+            { test: /\.woff(2)?(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: "url-loader?limit=10000&minetype=application/font-woff" },
+```
+
+jp(e)g, png and gif files are handled by `img` loader. If file size is below 8 KB, the image is converted
+to Base64 and directly embedded into the bundle. This is to optimise loading time. If image is bigger,
+it will be served via the web server like normal.
+
+```
+            { test: /\.(ttf|eot|svg)(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: "file-loader" },
+```
+
+The file loader will take .ttf, .eot and .svg files and will put them in the output directory with an
+unique name. This allows to require/import those files transparently. This specific loader is needed
+by Bootstrap dependency (could be useful for others too).
+
+```
+            {
+                test: /isotope-layout/,
+                loader: 'imports?define=>false&this=>window'
+            },
+        ]
+    },
+```
+
+The `imports` loader is a default webpack loader. It is needed to alter some globals when a JS module
+is loaded, to make it compatible with webpack (read [this](https://webpack.github.io/docs/shimming-modules.html)). The `isotope-layout` module used in MXCuBE 3 code for Sample Grid is not compatible
+with webpack by default, but it can be solved with this magic.
+
+``` 
+    plugins: [
+        new webpack.ProvidePlugin({
+            $: "jquery",
+            jQuery: "jquery",
+            "window.jQuery": "jquery"
+        })
+    ]
+```
+
+This plugin is a standard webpack plugin; it allows to make modules with dependency on jQuery that assume
+jQuery is always available to be made compatible with webpack. Everytime `$`, `jQuery` or `window.jQuery`
+is seen in a file, webpack adds the corresponding require/import automatically. This was added for `x-editable` dependency.
