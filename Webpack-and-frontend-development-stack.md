@@ -141,7 +141,7 @@ with webpack by default, but it can be solved with this magic.
 
 This plugin is a standard webpack plugin; this makes modules with dependency on jQuery that assume jQuery is already loaded and available in global namespace to be made compatible with webpack. Everytime `$`, `jQuery` or `window.jQuery` is seen in a file, webpack adds the corresponding require/import automatically. This was added for `x-editable` dependency.
 
-## latest addition to webpack.config.js: proxy feature
+## Latest addition to webpack.config.js: proxy feature
 
 While working with frontend stuff, at some point AJAX calls or WebSocket connections need to be tested.
 In this case, *webpack-dev-server* is not enough because it doesn't know how to deal with requests, it is
@@ -178,6 +178,78 @@ This allows to keep `webpack.config.js` clean in git, the only file that is not 
 module.exports = "http://aelita:8081"
 ```
 
+## Starting webpack-dev-server
+
+### package.json file
+
+webpack is built on top of [Node](https://nodejs.org/en/). The `package.json` file is used by **npm**, the
+Node Package Manager, to start/stop node services and to handle dependencies. That's why a `package.json`
+is also needed with webpack. The file is JSON encoded. Here is the basic configuration to be able
+to do `npm start` in order to start *webpack-dev-server* properly for MXCuBE 3 project:
+
+```
+{
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "./node_modules/.bin/webpack-dev-server --hot --inline --colors --host 0.0.0.0 --port 8090 --display-error-details --content-base mxcube3/static"
+  },
+  "name": "mxcube3",
+  "version": "0.1.0",
+  "main": "main.jsx",
+```
+
+The webpack executable is found in `./node_modules/.bin/webpack-dev-server`, which means webpack has been
+installed *locally* in the `./node_modules` directory.
+
+### Dependencies
+
+Dependencies are specified in `package.json` file:
+
+```
+  "dependencies": {
+    "react": "0.14.0",
+    "react-dom": "0.14.0",
+    "isotope-layout": "2.2.2",
+    "classnames": "2.2.0",
+    "bootstrap": "3.3.5",
+    "bootstrap-webpack": "0.0.5",
+    "jquery": "2.1.4",
+    "x-editable": "1.5.1"
+  },
+  "devDependencies": {
+    "babel-core": "5.8.29",
+    "babel-loader": "5.3.2",
+    "css-loader": "0.21.0",
+    "exports-loader": "0.6.2",
+    "extract-text-webpack-plugin": "0.8.2",
+    "file-loader": "0.8.4",
+    "http-server": "0.8.5",
+    "img-loader": "1.2.0",
+    "imports-loader": "0.6.5",
+    "json5": "0.4.0",
+    "less": "2.5.3",
+    "less-loader": "2.2.1",
+    "react-bootstrap": "^0.27.3",
+    "react-hot-loader": "^1.3.0",
+    "script-loader": "0.6.1",
+    "style-loader": "0.13.0",
+    "url-loader": "0.5.6",
+    "webpack": "1.12.2",
+    "webpack-dev-server": "1.12.1"
+```
+
+This list is built automatically when node modules are installed thanks to the `--saved` option:
+
+```
+npm -i module_name --saved
+```
+or
+```
+npm -i -D module_name --saved
+```
+(`-D` means dependency goes to `devDependencies`)
+
+All dependencies can be installed in one go using `npm install`.
 
 
 
