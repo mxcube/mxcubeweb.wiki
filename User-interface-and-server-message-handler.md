@@ -47,14 +47,15 @@ In [js.Functions.jsx] (https://github.com/mxcube/mxcube3/blob/master/mxcube3/js/
 ```javascript
 var socket = io.connect('http://' + document.domain + ':' + location.port+'/test');// + namespace);
 socket.on('newSignal', function(msg) {
-
+    //do something with the message, popup a modal, append to the log field,...
 }
-
 ```
- 
 
+Where ```'newSignal'``` is the signal name that was emitted in ```socketio.emit```, and ```'test'``` is the namespace. With these parameters one can filter the the incoming messages. Currently, all the messages go to the log field in the interface and the ```'centringSuccesful'``` message opens a modal window.
 
+A more detailed message/signal/namespace filtering will be required in the future as well as determine which are the messages we should propagate, probably not all of them are needed for the user.
 
+Example of messages received in the web interface (and appended to the log file):
 ```
 04/11/2015 12:52:43 #MaxLabMicrodiff::progressMessage::Data: ["Starting automatic centring procedure..."]
 04/11/2015 12:52:43 #MaxLabMicrodiff::progressMessage::Data: ["Loop found: Coord (215, 252)"]
