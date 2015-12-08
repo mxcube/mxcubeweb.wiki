@@ -2,7 +2,7 @@ This page will describe the steps required to successfully install and launch th
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
-Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm).
+Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all.
 
 **Cloning**:
 
@@ -22,11 +22,11 @@ All the requirements are in ```requirements.txt``` file, which is a list of all 
 
 ```$ pip install -r requirements.txt```
 
-and it will download and install all the missing python packages.
+and it will download and install all the missing python packages. Be carefull with the permissions if you are not using a virtual environment.
 
 **Running the server**:
 
-Assuming that previous steps were successful, now it's time to launch the server. The repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```).Just type:
+Assuming that previous steps were successful, now it's time to launch the server. The repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```). Just type:
 
 ```
 $ python mxcube3-server -r test/HardwareObjectsMockup.xml
@@ -40,7 +40,7 @@ WARNING:HWR:MiniDiff: sample changer is not defined in minidiff equipment /minid
 WARNING:HWR:MiniDiff: wago light is not defined in minidiff equipment /minidiff-mockup
 ```
 
-Now it's time to go to ```http://w-v-kitslab-mxcube-0:8082/``` and have fun.
+Now it's time to go to ```http://w-v-kitslab-mxcube-0:8082/``` and have fun. You can change the port in ```mxcube3-server:L8```, the ```0.0.0.0``` address means that the server is listening in all IP addresses on your local machine.
 
 **Interested only on the client**:
 
