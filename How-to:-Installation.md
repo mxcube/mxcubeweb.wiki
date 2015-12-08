@@ -1,6 +1,5 @@
 This page will describe the steps required to successfully install and launch the web version of MXCuBE, aka MXCuBE3.
 
-### Cloning repo
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm).
