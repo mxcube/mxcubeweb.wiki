@@ -34,7 +34,7 @@ If we want to add a new sample:
 aSampleNode = qmo.Sample()
 aSampleEntry = qe.SampleQueueEntry()
 ```
-but we need to associate the model to the entry
+but we need to associate the model to the entry, the model is the object which holds real data (e.g. configuration parameters for a data collection)
 ```
 aSampleEntry.set_data_model(aSampleNode)
 ```
