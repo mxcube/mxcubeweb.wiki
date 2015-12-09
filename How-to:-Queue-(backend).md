@@ -64,5 +64,11 @@ qm.add_child_at_id(1, dcNode)
 qm.queue_hwobj._queue_entry_list[0].enqueue(dcEntry)
 ```
 
-
+So, at this moment the _queue model_ and the_ executable queue_ (where is the glossary arrghh...) contains the same structure of elements. Now, it is time of executing that sample:
+```
+qm.queue_hwobj._queue_entry_list[0].execute()
+2015-12-09 11:01:28,121 INFO Calling execute on: <SampleQueueEntry object at 0x3b9be10> [<SampleCentringQueueEntry object at 0x3bf96d0> []<DataCollectionQueueEntry object at 0x3bf9150> []]
+INFO:queue_exec:Calling execute on: <SampleQueueEntry object at 0x3b9be10> [<SampleCentringQueueEntry object at 0x3bf96d0> []<DataCollectionQueueEntry object at 0x3bf9150> []]
+```
+Of course, it will fail because there are several things that need to be configured in the model (mounting mode, dc parameters, etc).
 
