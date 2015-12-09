@@ -1,0 +1,43 @@
+This page will try to explain and summarize how to work with the queue hardware object.
+
+**Queue and QueueModel**
+
+The QueueModel  is a key component in MxCuBE. It handles the data model for the Queue </HardwareObjects/Queue. Each task in the queue, is a subclass of </HardwareObjects/queue_entry>, and is associated with a model data node (TaskNode).
+
+The QueueModel and is designed to be part of a MVC like pattern, where the QueueModel acts as the **Controller**. The QueueModel has a reference to one or more RootNode objects which contain the model.
+
+The TreeBrick (in mxcube-Qt) and the Queue hardware objects behaves as **views** for the QueueModel. The TreeBrick is displaying the tasks for the user while the Queue represents the executable ‘entity'.
+
+The Queue contains QueueEntry objects, which each holds a reference to a TaskNode in the model. A mapping between TaskNodes and QueueEntries can be found at the end of the file HardwareObjecs/queue_entry.py. This makes it easy to add a new type of task.
+
+**Example by code**
+
+First of all we instantiate the queue.
+```
+from HardwareRepository import HardwareRepository as hwr
+import queue_model_objects_v1 as qmo
+import queue_entry as qe
+
+hwr_dir = '../../HardwareObjectsMockup.xml'
+hwr = hwr.HardwareRepository(hwr_dir)
+hwr.connect()
+
+import sys
+sys.path.append('./HardwareObjects')
+qm = hwr.getHardwareObject('queue-model')
+```
+
+If we want to add a new sample:
+```
+aSampleNode = qmo.Sample()
+aSampleEntry = qe.SampleQueueEntry()
+```
+but we need to associate the model to the entry
+```
+aSampleEntry.set_data_model(aSampleNode)
+```
+and still need to add the sample (model and entry) to the queue
+```
+
+
+```
