@@ -56,4 +56,13 @@ centEntry = qe.SampleCentringQueueEntry()
 centEntry.set_data_model(centNode)
 ```
 
-And then, add to the queue
+And then, add to the queue:
+```
+qm.add_child_at_id(1, centNode)
+qm.queue_hwobj._queue_entry_list[0].enqueue(centEntry)
+qm.add_child_at_id(1, dcNode)
+qm.queue_hwobj._queue_entry_list[0].enqueue(dcEntry)
+```
+
+
+
