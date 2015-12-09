@@ -15,6 +15,8 @@ The Queue contains QueueEntry objects, which each holds a reference to a TaskNod
 First of all we instantiate the queue.
 ```
 from HardwareRepository import HardwareRepository as hwr
+import sys
+sys.path.append('./HardwareObjects')
 import queue_model_objects_v1 as qmo
 import queue_entry as qe
 
@@ -22,8 +24,6 @@ hwr_dir = '../../HardwareObjectsMockup.xml'
 hwr = hwr.HardwareRepository(hwr_dir)
 hwr.connect()
 
-import sys
-sys.path.append('./HardwareObjects')
 qm = hwr.getHardwareObject('queue-model')
 ```
 
@@ -38,6 +38,22 @@ aSampleEntry.set_data_model(aSampleNode)
 ```
 and still need to add the sample (model and entry) to the queue
 ```
-
-
+qm.add_child(qm._selected_model, aSampleNode)
+#root = qm._selected_model
+#root.get_children()
+qm.queue_hwobj.enqueue(aSampleEntry)
+#qm.queue_hwobj._queue_entry_list
+#OUT: [<queue_entry.SampleQueueEntry at 0x3b9be10>]
 ```
+But, we still need to add useful tasks to the sample. First create:
+```
+dcNode = qmo.DataCollection()
+dcEntry = qe.DataCollectionQueueEntry()
+dcEntry.set_data_model(dcNode)
+
+centNode =  qmo.SampleCentring()
+centEntry = qe.SampleCentringQueueEntry()
+centEntry.set_data_model(centNode)
+```
+
+And then, add to the queue
