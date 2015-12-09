@@ -1,5 +1,7 @@
 This page will try to explain and summarize how to work with the queue hardware object.
 
+**NOTE**: I will (hopefully) keep this updated in parallel with the development, I know there are a few things missing, as for example how to populate tasks with real data.
+
 **Queue and QueueModel**
 
 The QueueModel  is a key component in MxCuBE. It handles the data model for the Queue </HardwareObjects/Queue. Each task in the queue, is a subclass of </HardwareObjects/queue_entry>, and is associated with a model data node (TaskNode).
@@ -71,4 +73,3 @@ qm.queue_hwobj._queue_entry_list[0].execute()
 INFO:queue_exec:Calling execute on: <SampleQueueEntry object at 0x3b9be10> [<SampleCentringQueueEntry object at 0x3bf96d0> []<DataCollectionQueueEntry object at 0x3bf9150> []]
 ```
 Of course, it will fail because there are several things that need to be configured in the model (mounting mode, dc parameters, etc).
-
