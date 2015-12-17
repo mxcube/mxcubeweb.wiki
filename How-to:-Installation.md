@@ -29,7 +29,7 @@ and it will download and install all the missing python packages. Be carefull wi
 Assuming that previous steps were successful, now it's time to launch the server. The repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```). Just type:
 
 ```
-$ python mxcube3-server -r test/HardwareObjectsMockup.xml
+$ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file log/mxcube3.log
  * Running on http://0.0.0.0:8082/
  * Restarting with reloader
 ERROR:HWR:Cannot load Hardware Object "/session" : file not found.
