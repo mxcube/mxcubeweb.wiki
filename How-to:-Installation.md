@@ -26,7 +26,11 @@ and it will download and install all the missing python packages. Be carefull wi
 
 **Running the server**:
 
-Assuming that previous steps were successful, now it's time to launch the server. The repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```). Just type:
+Assuming that previous steps were successful, now it's time to launch the server. First one needs to start the redis server by: 
+
+```$ redis-server&```
+
+For mxcube server, the repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```). Just type:
 
 ```
 $ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file log/mxcube3.log
