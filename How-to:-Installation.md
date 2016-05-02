@@ -8,10 +8,10 @@ Note that you need to install the ```pip``` tool, [see here] (https://pypi.pytho
 
 ```$ git clone git@github.com:mxcube/mxcube3.git --recursive```
 
-Currently we are using the 2.1 branch of HardwareObjects, so you need to switch to the 2.1 branch, 
+Currently we are using the 2.2 branch of HardwareObjects for mockups, so you need to switch to the 2.2 branch, 
 ```
 $ cd mxcube3/mxcube3/HardwareObjects
-$ git checkout -b 2.1 origin/2.1
+$ git checkout -b 2.2 origin/2.2
 $ cd ../../
 ```
 So, at this point your local copy should contain the latest version of the repo and all the required mxcube internals. But before launching the application some python packages must be installed.
