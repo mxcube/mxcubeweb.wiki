@@ -61,8 +61,17 @@ Point the npm client to the mxcube server, rename ```backend_server.js.example``
 And then, run webpack in development mode:
 ```
 $ npm start
+....
+   70:2   error  A function with a name starting with an uppercase letter should only be used as a constructor  new-cap
+   73:2   error  A function with a name starting with an uppercase letter should only be used as a constructor  new-cap
+   89:1   error  Line 89 exceeds the maximum line length of 100                                                 max-len
+  110:1   error  Line 110 exceeds the maximum line length of 100                                                max-len
+  110:92  error  Unexpected string concatenation
+....
 ```
 
-And finally, open a web browser a go to http://localhost:8090. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc. 
+The error messages are related to the linting rules, they just say that the code does not fully follow the coding convention, you can still run the server.
+
+Finally, open a web browser a go to http://localhost:8090. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc. 
 Then go to the "DataCollection" page (see the left bar) and you should see an image of a sample, no much to do since it is a mockup but you get the idea. You can try to a 3 click centring, which will give a point after a single click (mockup issue), right click on the point and select save, and then you can add a task to the saved point.
 
