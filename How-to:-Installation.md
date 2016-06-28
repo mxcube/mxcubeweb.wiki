@@ -34,17 +34,19 @@ For mxcube server, the repository already contains a mockup folder for the confi
 
 ```
 $ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file log/mxcube3.log
- * Running on http://0.0.0.0:8081/
- * Restarting with reloader
-ERROR:HWR:Cannot load Hardware Object "/session" : file not found.
-WARNING:root:Could not find autocentring library, automatic centring is disabled
-INFO:HWR:initializing camera object
-INFO:HWR:going to poll images
-WARNING:HWR:MiniDiff: sample changer is not defined in minidiff equipment /minidiff-mockup
-WARNING:HWR:MiniDiff: wago light is not defined in minidiff equipment /minidiff-mockup
+* Restarting with stat
+2016-06-28 17:59:17,399 |INFO   | Module load, probably application start
+ * Debugger is active!
+ * Debugger pin code: 538-886-758
+No handlers could be found for logger "root"
+* [HWR] INFO 2016-06-28 17:59:17,518 initializing camera object
+* [HWR] INFO 2016-06-28 17:59:17,520 going to poll images
+* [HWR] WARNING 2016-06-28 17:59:17,538 MiniDiff: Grid direction is not defined. Using default.
+* [HWR] WARNING 2016-06-28 17:59:17,538 Sample Changer is not defined.
+.......
 ```
 
-At this time the mxcube3 server should be running. You can change the port in ```mxcube3-server:L8```, the ```0.0.0.0``` address means that the server is listening in all IP addresses on your local machine.
+At this time the mxcube3 server should be running. You can change the port in ```mxcube3-server:L8```, the ```0.0.0.0``` address means that the server is listening in all IP addresses on your local machine. 
 
 **Running the web client**:
 
@@ -61,6 +63,6 @@ And then, run webpack in development mode:
 $ npm start
 ```
 
-And finally, open a web browser a go to http://localhost:8090. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc.
+And finally, open a web browser a go to http://localhost:8090. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc. 
 Then go to the "DataCollection" page (see the left bar) and you should see an image of a sample, no much to do since it is a mockup but you get the idea. You can try to a 3 click centring, which will give a point after a single click (mockup issue), right click on the point and select save, and then you can add a task to the saved point.
 
