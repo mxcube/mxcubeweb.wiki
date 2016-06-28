@@ -2,7 +2,11 @@ This page will describe the steps required to successfully install and launch th
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
-Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all.
+Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all (although the versions that come with ubuntu 16.04 are ok, though they are slightly higher in version number).
+
+The development environment requires two server to be running:
+* Mxcube3 server: the python server that talks to the hardware objects
+* Npm server: the server that provides the web interface and talks to the python server
 
 **Cloning**:
 
@@ -20,7 +24,7 @@ All the requirements are in ```requirements.txt``` file, which is a list of all 
 
 and it will download and install all the missing python packages. Be carefull with the permissions if you are not using a virtual environment.
 
-**Running the server**:
+**Running the mxcube3 server**:
 
 Assuming that previous steps were successful, now it's time to launch the server. First one needs to start the redis server by: 
 
@@ -30,7 +34,7 @@ For mxcube server, the repository already contains a mockup folder for the confi
 
 ```
 $ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file log/mxcube3.log
- * Running on http://0.0.0.0:8082/
+ * Running on http://0.0.0.0:8081/
  * Restarting with reloader
 ERROR:HWR:Cannot load Hardware Object "/session" : file not found.
 WARNING:root:Could not find autocentring library, automatic centring is disabled
@@ -40,17 +44,17 @@ WARNING:HWR:MiniDiff: sample changer is not defined in minidiff equipment /minid
 WARNING:HWR:MiniDiff: wago light is not defined in minidiff equipment /minidiff-mockup
 ```
 
-Now it's time to go to ```http://w-v-kitslab-mxcube-0:8082/``` and have fun. You can change the port in ```mxcube3-server:L8```, the ```0.0.0.0``` address means that the server is listening in all IP addresses on your local machine.
+At this time the mxcube3 server should be running. You can change the port in ```mxcube3-server:L8```, the ```0.0.0.0``` address means that the server is listening in all IP addresses on your local machine.
 
-**Interested only on the client**:
+**Running the web client**:
 
-It is also possible to test the web interface without worrying about the server. In this case, no mockups are needed and all the calls that are supposed to be sent to the server will not have any effect, but again, you can have a look at how the interface looks. We are using ```webpack development server``` for that purpose.
-
-First you need to install the requirements for the web client, you can have a look at ```package.json``` if you are curious. 
+The default repository does not contain the compiled javascript code so one needs to launch the npm server that will talk to the server. First you need to install the requirements for the web client, you can have a look at ```package.json``` if you are curious. 
 
 ```
 $ npm install
 ```
+
+Point the npm client to the mxcube server, rename ```backend_server.js.example``` to ```backend_server.js``` (so that the npm server knows where is the backend server). By default it points to localhost:8081, if your server is running somewhere else change accordingly.
 
 And then, run webpack in development mode:
 ```
