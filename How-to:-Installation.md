@@ -6,6 +6,7 @@ Note that you need to install the ```pip``` tool, [see here] (https://pypi.pytho
 
 The development environment requires two server to be running:
 * Mxcube3 server: the python server that talks to the hardware objects
+* Redis: the server storing session information
 * Npm server: the server that provides the web interface and talks to the python server
 
 **Cloning**:
@@ -28,6 +29,8 @@ like systems here is the list:
      sudo apt install libsasl2-dev python-dev libssl-dev
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
+
+Additionally, `redis` needs to be installed. The easiest is to go to [redis.io](http://redis.io) and to follow instructions in `Download` section.
 
 **Installing python requirements**:
 
@@ -85,6 +88,6 @@ $ npm start
 
 The error messages are related to the linting rules, they just say that the code does not fully follow the coding convention, you can still run the server.
 
-Finally, open a web browser a go to http://localhost:8090. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc. In the top of this view you can switch between sample-changer and manual mode.
+Finally, open a web browser a go to `http://localhost:8090`. Since we are using mockups you can type whatever you want in the user&password (but at least one char). At this point you should see the "sample grid" view, where you can add samples&tasks to the queue, you can check sample changer contents and the grid will be populated with some dummy samples to play with. Click, select, add tasks to samples, etc. In the top of this view you can switch between sample-changer and manual mode.
 Then go to the "DataCollection" page (see the left bar) and you should see an image of a sample, no much to do since it is a mockup but you get the idea. You can try to a 3 click centring, which will give a point after a single click (mockup issue), right click on the point and select save, and then you can add a task to the saved point.
 
