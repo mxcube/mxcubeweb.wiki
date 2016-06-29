@@ -2,9 +2,23 @@ This page will describe the steps required to successfully install and launch th
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
+**Installing system packages**:
+
 Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all (although the versions that come with ubuntu 16.04 are ok, though they are slightly higher in version number).
 
-The development environment requires two server to be running:
+For Ubuntu-like systems here is the list:
+
+     sudo apt install git
+     sudo apt install npm
+     sudo apt install python-pip
+     sudo apt install libldap2-dev
+     sudo apt install libsasl2-dev python-dev libssl-dev
+     sudo apt install libxml2-dev libxslt1-dev
+     sudo apt install libjpeg-dev
+
+Additionally, `redis` needs to be installed. The easiest is to go to [redis.io](http://redis.io) and to follow instructions in `Download` section.
+
+The development environment requires three servers to be running:
 * Mxcube3 server: the python server that talks to the hardware objects
 * Redis: the server storing session information
 * Npm server: the server that provides the web interface and talks to the python server
@@ -16,21 +30,6 @@ The development environment requires two server to be running:
 Currently we are using the 2.2 branch of HardwareObjects for mockups, and the submodule already points to 2.2.
 
 So, at this point your local copy should contain the latest version of the repo and all the required mxcube internals. But before launching the application some python packages must be installed.
-
-**Installing system packages**:
-
-Depending on your OS and the state of your system you may need additional packages. For Ubuntu
-like systems here is the list:
-
-     sudo apt install git
-     sudo apt install npm
-     sudo apt install python-pip
-     sudo apt install libldap2-dev
-     sudo apt install libsasl2-dev python-dev libssl-dev
-     sudo apt install libxml2-dev libxslt1-dev
-     sudo apt install libjpeg-dev
-
-Additionally, `redis` needs to be installed. The easiest is to go to [redis.io](http://redis.io) and to follow instructions in `Download` section.
 
 **Installing python requirements**:
 
