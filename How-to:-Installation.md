@@ -16,6 +16,19 @@ Currently we are using the 2.2 branch of HardwareObjects for mockups, and the su
 
 So, at this point your local copy should contain the latest version of the repo and all the required mxcube internals. But before launching the application some python packages must be installed.
 
+**Installing system packages**:
+
+Depending on your OS and the state of your system you may need additional packages. For Ubuntu
+like systems here is the list:
+
+     sudo apt install git
+     sudo apt install npm
+     sudo apt install python-pip
+     sudo apt install libldap2-dev
+     sudo apt install libsasl2-dev python-dev libssl-dev
+     sudo apt install libxml2-dev libxslt1-dev
+     sudo apt install libjpeg-dev
+
 **Installing python requirements**:
 
 All the requirements are in ```requirements.txt``` file, which is a list of all the packages and their respective versions. So, just type the following;
