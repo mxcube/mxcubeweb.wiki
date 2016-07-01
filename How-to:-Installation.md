@@ -9,7 +9,7 @@ Note that you need to install the ```pip``` tool, [see here] (https://pypi.pytho
 For Ubuntu-like systems here is the list:
 
      sudo apt install git
-     sudo apt install npm
+     sudo apt install npm nodejs-legacy
      sudo apt install python-pip
      sudo apt install libldap2-dev
      sudo apt install libsasl2-dev python-dev libssl-dev
