@@ -17,7 +17,16 @@ For Ubuntu-like systems here is the list:
      sudo apt install libjpeg-dev
      sudo apt install redis-server
 
-**Note**: In Ubuntu 14.04 the default npm version is too old (v 1.3.10), please update it to newer version with ```sudo npm install -g npm```
+**Note**: In Ubuntu 14.04 the default npm version is too old (v 1.3.10), please update it to newer version
+```
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+and then, update npm:
+```
+curl https://www.npmjs.com/install.sh | sh
+```
+
 
 **Cloning**:
 
