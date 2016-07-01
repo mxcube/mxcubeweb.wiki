@@ -15,8 +15,7 @@ For Ubuntu-like systems here is the list:
      sudo apt install libsasl2-dev python-dev libssl-dev
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
-
-Additionally, `redis` needs to be installed. The easiest is to go to [redis.io](http://redis.io) and to follow instructions in `Download` section.
+     sudo apt install redis-server
 
 **Cloning**:
 
