@@ -16,6 +16,7 @@ For Ubuntu-like systems here is the list:
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
      sudo apt install redis-server
+     sudo apt install liblapack-dev
 
 **Note**: In Ubuntu 14.04 the default npm version is too old (v 1.3.10), please update it to newer version
 ```
