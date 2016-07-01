@@ -24,7 +24,9 @@ sudo apt-get install -y nodejs
 ```
 and then, update npm:
 ```
-curl https://www.npmjs.com/install.sh | sh
+curl https://www.npmjs.com/install.sh > install.sh
+chmod +x install.sh
+sudo ./install.sh
 ```
 
 
