@@ -18,7 +18,8 @@ For Ubuntu-like systems here is the list:
      sudo apt install redis-server
      sudo apt install liblapack-dev
 
-**Note**: In Ubuntu 14.04 the default npm version is too old (v 1.3.10), please update it to newer version
+**Note for Ubuntu 14.04**:
+The default npm version is too old (v 1.3.10), please update it to newer version
 ```
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
@@ -29,7 +30,6 @@ curl https://www.npmjs.com/install.sh > install.sh
 chmod +x install.sh
 sudo ./install.sh
 ```
-
 
 **Cloning**:
 
@@ -83,6 +83,8 @@ The default repository does not contain the compiled javascript code so one need
 ```
 $ npm install
 ```
+**Note for Ubuntu 14.04**:
+It might happen that not all the packages in packages.json are installed. Run ```npm install --dev```
 
 Point the npm client to the mxcube server, rename ```backend_server.js.example``` to ```backend_server.js``` (so that the npm server knows where is the backend server). By default it points to localhost:8081, if your server is running somewhere else change accordingly.
 
