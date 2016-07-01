@@ -86,6 +86,7 @@ The default repository does not contain the compiled javascript code so one need
 $ npm install
 ```
 *Note:* run this also: ```npm install fabric```
+
 *Note for Ubuntu 14.04*:
 It might happen that not all the packages in packages.json are installed. Run ```npm install --dev```
 
