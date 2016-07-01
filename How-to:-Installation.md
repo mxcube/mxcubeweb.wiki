@@ -16,6 +16,7 @@ For Ubuntu-like systems here is the list:
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
      sudo apt install redis-server
+     sudo apt-get install python-dev
 
 **Cloning**:
 
