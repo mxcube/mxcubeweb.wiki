@@ -21,7 +21,7 @@ For Ubuntu-like systems here is the list:
      sudo apt install liblapack-dev, gfortran
 
 *Note for Ubuntu 14.04*:
-The default npm version is too old (v 1.3.10), please update it to newer version
+The default npm version is too old (v 1.3.10), please update it to newer version. First update node:
 ```
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
