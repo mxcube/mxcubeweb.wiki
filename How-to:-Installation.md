@@ -88,7 +88,7 @@ $ npm install
 *Note:* run this when the previous one finishes: ```npm install fabric```
 
 *Note for Ubuntu 14.04*:
-It might happen that not all the packages in packages.json are installed. Run ```npm install --dev```
+It might happen that not all the packages in packages.json are installed (missing webpack-dev-server). Run ```npm install --dev```
 
 Point the npm client to the mxcube server, rename ```backend_server.js.example``` to ```backend_server.js``` (so that the npm server knows where is the backend server). By default it points to localhost:8081, if your server is running somewhere else change accordingly.
 
