@@ -47,7 +47,7 @@ All the requirements are in ```requirements.txt``` file, which is a list of all 
 
 ```$ pip install -r requirements.txt```
 
-and it will download and install all the missing python packages. Be carefull with the permissions if you are not using a virtual environment.
+and it will download and install all the missing python packages. Be carefull with the permissions if you are not using a virtual environment (add ```sudo```).
 
 **Running the mxcube3 server**:
 
