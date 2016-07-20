@@ -66,7 +66,7 @@ Assuming that previous steps were successful, now it's time to launch the server
 For mxcube server, the repository already contains a mockup folder for the configuration of the hardware objects (```test/HardwareObjectsMockup.xml```). Just type:
 
 ```
-$ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file log/mxcube3.log
+$ python mxcube3-server -r test/HardwareObjectsMockup.xml --log-file mxcube3.log
 * Restarting with stat
 2016-06-28 17:59:17,399 |INFO   | Module load, probably application start
  * Debugger is active!
