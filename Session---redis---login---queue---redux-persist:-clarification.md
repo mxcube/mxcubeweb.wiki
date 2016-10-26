@@ -38,7 +38,7 @@ we refresh the application, for example.
 We thought it would be good to store the queue each time it gets modified in the user session, in order to be able to recover it if needed. The typical scenario is the disconnected client: when client comes back, if it is the same session it would be
 great to get back to the same state with the same queue (see issue #366).
 
-We started with making the Queue serializable, so we could pickle the entire queue within the user session. This raises the question of de-serialization for the client: it has to be updated with appropriate data to reconstruct the UI. We didn't implement anything like that yet.
+We started with making the Queue serializable, so we could pickle the entire queue within the user session. This raises the question of de-serialization for the client: it has to be updated with appropriate data to reconstruct the UI. This is implemented with the `queue_to_json()` method.
 
 ## redux-persist
 
