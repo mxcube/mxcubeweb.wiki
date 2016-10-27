@@ -27,6 +27,14 @@ When user logs in into MXCuBE 3, a new session is established. If login is succe
 
    ```{ 'loginID': loginID, 'password': password, 'loginRes': loginRes }```
 
+`loginRes` is a structure like: 
+ 
+   ```{'status':{ "code": "ok", "msg": msg }, 'Proposal': proposal,
+       'session': todays_session,
+       "local_contact": self.get_session_local_contact(todays_session['session']['sessionId']),
+       "person": prop['Person'],
+       "laboratory": prop['Laboratory']}```
+
 When user logs out, session information is destroyed.
 
 *Auto-login feature*: if the user sends a cookie corresponding to a session we already keep, and this user is not logged in yet,
