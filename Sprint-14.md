@@ -51,3 +51,14 @@ You can track the status of each Issue during the sprint using the virtual board
 | Pull Request | Title | 
 |--------------|:-----:|
 | | |
+
+## What's Next?
+
+In case we clear the backlog with enough time, here is a list of the next priority issues.
+
+| Issue | Title | Importance | Points | 
+|-------|:-----:|:----------:|:------:|
+| #403| [Draw a grid for a mesh scan](https://github.com/mxcube/mxcube3/issues/403) |90 | 5 |
+| #404| [Execute mesh scans](https://github.com/mxcube/mxcube3/issues/404) |90 | 8 |
+| #405| [Display mesh results](https://github.com/mxcube/mxcube3/issues/405) |90 | 5 |
+| #406| [Save screenshot of a mesh scan](https://github.com/mxcube/mxcube3/issues/406) | 90 | 3 |
