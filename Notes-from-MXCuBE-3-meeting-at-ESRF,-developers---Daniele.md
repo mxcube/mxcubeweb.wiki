@@ -27,3 +27,5 @@
 - [ ] Mesh - TBD
 - [ ] SC interface polishing - TBD
 
+*Additional comments from Matias*: talking about priorities, we also have the tasks to be done in the project planning (see
+MXCUBE 3 project page with cards on github). For icons, we could try via [fiverr](http://www.fiverr.com) if we can't get a professional designer?
