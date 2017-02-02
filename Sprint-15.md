@@ -17,8 +17,6 @@ Focus Factor = ...
 
 # Sprint data
 
-Without data from the previous sprint, this section is also not possible to calculate.
-
 Velocity available at the end of the sprint.
 
 Points forecast = lets assume that we can keep the actual velocity, so 16.
