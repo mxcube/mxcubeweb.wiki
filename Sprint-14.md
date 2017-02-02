@@ -26,7 +26,7 @@ You can track the status of each Issue during the sprint using the virtual board
 
 | Issue | Title | Points | Importance | Status |
 |-------|:-----:|:------:|:----------:|:------:|
-| #117  | [Characterization results](https://github.com/mxcube/mxcube3/issues/117)               | 5 | 90  | in progress|
+| #117  | [Characterization results](https://github.com/mxcube/mxcube3/issues/117)               | 5 | 90  | moved to next sprint |
 | #397  | [Log messages for MD3](https://github.com/mxcube/mxcube3/issues/397)                   | 2 | 100 | done |
 | #416  | [Adding tasks directly on sample in sample grid (continuation of #411](https://github.com/mxcube/mxcube3/issues/416)                   | ... | 100 | done |
 
