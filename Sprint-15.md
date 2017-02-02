@@ -32,20 +32,20 @@ You can track the status of each Issue during the sprint using the virtual board
 | Issue | Title | Points | Importance | Status |
 |-------|:-----:|:------:|:----------:|:------:|
 | #117  | [Characterization results](https://github.com/mxcube/mxcube3/issues/117)    | 5 | 90  | |
-| #445  | [Top Bar redrawing](https://github.com/mxcube/mxcube3/issues/445)           | X | 100 | |
-| #??  | Stability (different issues to be addressed)                   | X | 100 | |
-| #??  | Sample changer (issue number???)           | X |  | |
+| #445  | [Top Bar redrawing](https://github.com/mxcube/mxcube3/issues/445)           | ? | 100 | |
+| #??  | Stability (different issues to be addressed)                   | ? | 100 | |
+| #??  | Sample changer (issue number???)           | ? |  | |
 
 
 ## ESRF
 
 | Issue | Title | Points | Importance | Status |
 |-------|:-----:|:------:|:----------:|:------:|
-| #??  | Sample Grid                | X | | |
+| #451  | [Refactor Sample Grid](https://github.com/mxcube/mxcube3/issues/451) | ? | | |
+| #450  | [Remove isotoope from Grid](https://github.com/mxcube/mxcube3/issues/450) | ? | | |
 | #??  | Sample Changer integration      | | | |
-| #??  | Polish UI                     | | | |
-| #??  | Dialog for collect | X |  | |
-| #??  | Plot scans         | X |  | |
+| #457  | [Confirm dialogs](https://github.com/mxcube/mxcube3/pull/457) | ? |  | |
+| #??  | Plot scans         | ? |  | |
 
 ## Unplanned
 
