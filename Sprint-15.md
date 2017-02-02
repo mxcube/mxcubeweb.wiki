@@ -42,7 +42,7 @@ You can track the status of each Issue during the sprint using the virtual board
 | Issue | Title | Points | Importance | Status |
 |-------|:-----:|:------:|:----------:|:------:|
 | #451  | [Refactor Sample Grid](https://github.com/mxcube/mxcube3/issues/451) | ? | | |
-| #450  | [Remove isotoope from Grid](https://github.com/mxcube/mxcube3/issues/450) | ? | | |
+| #450  | [Remove isotope from Grid](https://github.com/mxcube/mxcube3/issues/450) | ? | | |
 | #??  | Sample Changer integration      | | | |
 | #457  | [Confirm dialogs](https://github.com/mxcube/mxcube3/pull/457) | ? |  | |
 | #??  | Plot scans         | ? |  | |
