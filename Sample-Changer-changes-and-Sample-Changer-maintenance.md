@@ -22,7 +22,8 @@ To be able to respond to different types of sample changers with completely diff
    - a free-format message to inform users about any incidence
 
 SC_Maintenance hardware object must provide:
-(see CatsMaint.py in HardwarObjects/sample_changer for example)
+(see CatsMaint.py in HardwarObjects/sample_changer for example): ::
+
    get_cmd_info() method
       returns a list with a series of "command groups". Each group is composed of a label and as list of commands
       a command is represented as a list with at least 3 values:
