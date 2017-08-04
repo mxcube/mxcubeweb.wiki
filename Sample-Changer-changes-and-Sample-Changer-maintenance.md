@@ -24,25 +24,27 @@ To be able to respond to different types of sample changers with completely diff
 SC_Maintenance hardware object must provide:
 (see CatsMaint.py in HardwarObjects/sample_changer for example): ::
 
-   get_cmd_info() method
+get_cmd_info() method
       returns a list with a series of "command groups". Each group is composed of a label and as list of commands
       a command is represented as a list with at least 3 values:
           cmd = [ cmdname, cmdlabel, cmddesc ]
 
-   send_command(cmdname, args) method
+send_command(cmdname, args) method
       this method will actually execute the command
 
-   get_global_state() method
+get_global_state() method
       returns three values:
-          state_dict()
-              - dictionary with keys and boolean value indicating state of subsystem (on/off)
+
+      state_dict():
+          dictionary with keys and boolean value indicating state of subsystem (on/off)
  
-          cmd_state_dict()
-              - for every cmdname given in the data returned by get_cmd_info() this dictionary, indexed by cmdname, provides a boolean value to specify whether the commands is currently available for use or not.
+      cmd_state_dict():
+          for every cmdname given in the data returned by get_cmd_info() this dictionary, indexed by cmdname, provides a boolean value to specify whether the commands is currently available for use or not.
 
-          message - string containing meaningful information about operation, incidences or other
+      message:
+          string containing meaningful information about operation, incidences or other
 
-   SIGNAL:  globalStateChanged, (state_dict, cmd_state_dict, message). 
+SIGNAL: globalStateChanged, (state_dict, cmd_state_dict, message). 
      emit the same information as in get_global_state() at any time it changes
 
 
