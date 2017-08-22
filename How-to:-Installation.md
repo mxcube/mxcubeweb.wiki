@@ -1,6 +1,6 @@
 This page describes the steps required to successfully install and launch MXCuBE-3.
 
-***Automated install***
+## Automated install
 
 There is a script for Debian package based systems, that downloads and installs the necessary 
 dependencies automatically.
@@ -16,9 +16,11 @@ This script should work for versions of Debian 7 and later, Ubuntu
 Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus, and should work
 on distributions with similar package configurations.
 
-**Installing system packages**:
+## Manual install
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+
+**Installing system packages**:
 
 Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node > v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) > v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all (the versions that come with ubuntu 16.04 are ok, the ones in 14.04 need to be updated, see below).
 These steps have been tested in Kubuntu 16.04 and Ubuntu 14.04, clean install and everything updated.
