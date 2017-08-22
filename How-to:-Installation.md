@@ -7,8 +7,10 @@ dependencies automatically.
 
 Simply run either of:
 
-`curl -o- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash`
-`wget -q0- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash`
+```
+curl -o- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash
+wget -q0- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash
+```
 
 This script should work for versions of Debian 7 and later, Ubuntu 
 Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus.
