@@ -1,6 +1,18 @@
-This page will describe the steps required to successfully install and launch the web version of MXCuBE, aka MXCuBE3.
+This describes the steps required to successfully install and launch MXCuBE-3.
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+
+** Automated install **
+There is a script for Debian packaged based systems, that downloads and installs the necessary 
+dependencies automatically.
+
+Simply run either of:
+
+`curl -o- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash`
+`wget -q0- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install.sh | bash`
+
+This script should work for versions of Debian 7 and later, Ubuntu 
+Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus.
 
 **Installing system packages**:
 
