@@ -2,7 +2,7 @@ This page describes the steps required to successfully install and launch MXCuBE
 
 **Automated install**
 
-There is a script for Debian packaged based systems, that downloads and installs the necessary 
+There is a script for Debian package based systems, that downloads and installs the necessary 
 dependencies automatically.
 
 Simply run either of:
@@ -13,7 +13,8 @@ wget -q0- https://raw.githubusercontent.com/mxcube/mxcube3/master/debian-install
 ```
 
 This script should work for versions of Debian 7 and later, Ubuntu 
-Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus.
+Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus, and should work
+on distributions with similar package configurations.
 
 **Installing system packages**:
 
