@@ -1,6 +1,6 @@
 This page describes the steps required to successfully install and launch MXCuBE-3.
 
-*Automated install*
+***Automated install***
 
 There is a script for Debian package based systems, that downloads and installs the necessary 
 dependencies automatically.
