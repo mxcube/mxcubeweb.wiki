@@ -25,8 +25,8 @@ Before installing packages it might be useful to have a look at configuring a vi
 Note that you need to install the ```pip``` tool, [see here] (https://pypi.python.org/pypi/pip); as well as Node > v 4.2.2 [here] (https://nodejs.org/en/), and the Node Package Manager (npm) > v2.14.x [here] (https://www.npmjs.com/package/npm). Be very carefull with the version numbers, otherwise the client interface might not work at all (the versions that come with ubuntu 16.04 are ok, the ones in 14.04 need to be updated, see below).
 These steps have been tested in Kubuntu 16.04 and Ubuntu 14.04, clean install and everything updated.
 
-For Ubuntu-like systems here is the list:
-
+For Debian package based systems:
+```
      sudo apt install git
      sudo apt install npm nodejs-legacy
      sudo apt install python-pip
@@ -35,9 +35,8 @@ For Ubuntu-like systems here is the list:
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
      sudo apt install redis-server
-     # the following ones for Ubuntu 14.04
      sudo apt install liblapack-dev, gfortran
-
+```
 *Note for Ubuntu 14.04*:
 The default npm version is too old (v 1.3.10), please update it to newer version. First update node:
 ```
