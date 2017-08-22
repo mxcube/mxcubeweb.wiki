@@ -2,7 +2,7 @@ This describes the steps required to successfully install and launch MXCuBE-3.
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
-** Automated install **:
+**Automated install**:
 
 There is a script for Debian packaged based systems, that downloads and installs the necessary 
 dependencies automatically.
