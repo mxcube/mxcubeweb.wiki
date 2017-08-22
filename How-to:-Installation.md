@@ -55,6 +55,7 @@ sudo ./install.sh
 ```$ git clone git@github.com:mxcube/mxcube3.git --recursive```
 
 If you have any publickey issue use:
+
 ```git clone https://github.com/mxcube/mxcube3.git --recursive```
 
 Currently we are using the 2.2 branch of HardwareObjects for mockups, and the submodule already points to 2.2.
