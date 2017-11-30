@@ -37,6 +37,18 @@ For Debian package based systems:
      sudo apt install redis-server
      sudo apt install liblapack-dev, gfortran
 ```
+
+For Redhat & CentOS:
+```
+     yum install -y epel-release
+     yum install -y git
+     yum install -y python-pip
+     yum install -y openldap-devel python-devel openssl-devel libpng-devel cairo-devel
+     yum install -y redis
+     yum install -y gcc gcc-c++
+     yum install -y npm nodejs-legacy
+```
+
 *Note for Ubuntu 14.04*:
 The default npm version is too old (v 1.3.10), please update it to newer version. First update node:
 ```
