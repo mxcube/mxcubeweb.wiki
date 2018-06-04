@@ -35,7 +35,7 @@ For Debian package based systems:
      sudo apt install libxml2-dev libxslt1-dev
      sudo apt install libjpeg-dev
      sudo apt install redis-server
-     sudo apt install liblapack-dev, gfortran
+     sudo apt install liblapack-dev gfortran
 ```
 
 For Redhat & CentOS:
