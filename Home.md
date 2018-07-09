@@ -28,6 +28,7 @@ Its recommended to get a [Technical overview](https://github.com/mxcube/mxcube3/
 
 ### Running client
 
+Install the necessary dependencies by issuing:
 ```
    npm install
 ```
@@ -38,5 +39,13 @@ And then, run webpack in development mode:
    npm start
 ```
 
-And finally, open a web browser a go to http://localhost:8090. 
+Open a web browser a go to http://localhost:8090. 
+Or for generating a production bunlde:
+
+```
+npm run build
+```
+
+Open a web browser a go to http://localhost:8081. 
+
 
