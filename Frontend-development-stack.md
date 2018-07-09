@@ -1,5 +1,3 @@
-# Frontend development stack
-
 Base elements of MXCuBE 3 frontend development stack are:
 - [Webpack](https://webpack.js.org/)
 - [ReactJS](https://facebook.github.io/react/)
