@@ -1,6 +1,23 @@
-# Webpack and frontend development stack
+# Frontend development stack
 
-## Why webpack ?
+Base elements of MXCuBE 3 frontend development stack are:
+- [Webpack](https://webpack.js.org/)
+- [ReactJS](https://facebook.github.io/react/)
+- [Babel](https://babeljs.io/)
+- [Bootstrap](http://getbootstrap.com) (through [react-bootstrap](https://react-bootstrap.github.io))
+- [react-hot-loader](https://gaearon.github.io/react-hot-loader/)
+
+## Babel
+
+Babel transpiles (a new word to mix 'compile' and 'transform') Javascript code written with latest coding standard (ES6 or even ES2015) to classic Javascript (ES5) that all browsers can run. This allows to use new features like the module system in today's code, without worrying about web browsers compatibility.
+
+Babel ships with built-in support for JSX. It replaces completely the need for former jsx-transform.
+
+## React hot loader
+
+React Hot Loader works with webpack-dev-server with hot reloading enabled. It keeps React components mounted, preserving the state, when JSX file is changed. It is very comfortable while developing, since edits are immediately in effect.
+
+## Webpack
 
 One of the best ways to handle the organization of a code base it to divide it into modules. Webpack is a module bundler, it generates static assets from the different modules and dependencies used in the project, these static assets are often referred to as *bundles*. Utilizing a module bundler enhances not only the development, but also the user experience since static assets cane be optimized to decrease load time.
 
@@ -12,25 +29,7 @@ There are a many popular module bundlers, some of which you might either used or
 
 All those features can be achieved differently using other tools, but webpack bring them all in one tool.
 
-## Frontend development stack
-
-Base elements of MXCuBE 3 frontend development stack are:
-- [ReactJS](https://facebook.github.io/react/)
-- [Babel](https://babeljs.io/)
-- [Bootstrap](http://getbootstrap.com) (through [react-bootstrap](https://react-bootstrap.github.io))
-- [react-hot-loader](https://gaearon.github.io/react-hot-loader/)
-
-### Babel
-
-Babel transpiles (a new word to mix 'compile' and 'transform') Javascript code written with latest coding standard (ES6 or even ES2015) to classic Javascript (ES5) that all browsers can run. This allows to use new features like the module system in today's code, without worrying about web browsers compatibility.
-
-Babel ships with built-in support for JSX. It replaces completely the need for former jsx-transform.
-
-### React hot loader
-
-React Hot Loader works with webpack-dev-server with hot reloading enabled. It keeps React components mounted, preserving the state, when JSX file is changed. It is very comfortable while developing, since edits are immediately in effect.
-
-## webpack.config.js step by step
+### webpack.config.js step by step
 
 Here is the webpack configuration file in use with MXCuBE 3, with detailed information regarding
 each part of the config. The configuration file format is Javascript:
