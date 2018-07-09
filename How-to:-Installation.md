@@ -16,7 +16,7 @@ This script should work for versions of Debian 7 and later, Ubuntu
 Trusty Tahr and later. Its been tested on Debain 7 and Ubuntu Xenial Xerus, and should work
 on distributions with similar package configurations.
 
-## Manual install
+## Manual install (from source)
 
 Before installing packages it might be useful to have a look at configuring a virtual environment, so you do not change your system. For example [here] (http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
