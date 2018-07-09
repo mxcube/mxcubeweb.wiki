@@ -1,4 +1,4 @@
-This page describes the steps required to successfully install and launch MXCuBE-3.
+This page describes the steps required to install and launch MXCuBE-3.
 
 ## Automated install
 
