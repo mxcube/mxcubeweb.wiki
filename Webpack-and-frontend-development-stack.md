@@ -2,12 +2,9 @@
 
 ## Why webpack ?
 
-Webpack is a module bundler: it takes modules + dependencies and generates static assets representing those modules (aka *bundles*), to be used within the final web application pages. 
+One of the best ways to handle the organization of a code base it to divide it into modules. Webpack is a module bundler, it generates static assets from the different modules and dependencies used in the project, these static assets are often referred to as *bundles*. Utilizing a module bundler enhances not only the development, but also the user experience since static assets cane be optimized to decrease load time.
 
-One of the best ways to handle the organization of JavaScript it to break code into modules. When working with
-a large codebase or just researching, it is critical to keep the code organized. Utilizing a module system enhances not only the development, but also the user experience since static assets are highly optimized to load as fast as possible. 
-
-When it comes to module systems there are a few popular ones which you might of either used or heard about like [Browserify](http://www.browserify.org) or [RequireJS](http://www.requirejs.org). Both of these are extremely helpful and do a great job but webpack has some extra features:
+There are a many popular module bundlers, some of which you might either used or heard about like [Browserify](http://www.browserify.org) or [RequireJS](http://www.requirejs.org). Both of these are extremely helpful and do a great job. Webpack however has, at the time of writing, some extra features:
 - Webpack can easily **split an application into multiple files**: codebase can be split into multiple chunks and those chunks can be loaded on demand reducing the initial loading time of your application.
 - Webpack can build and bundle CSS, preprocessed CSS, compile-to-JS languages (like CoffeeScript), images and more by utilising **webpack loaders**. It is similar to [grunt](http://gruntjs.com) or [gulp](http://gulpjs.com) tasks.
 - **plugins** have the ability to inject themselves into the build process to do all sorts of crazy stuff.
