@@ -1,6 +1,6 @@
 MXCuBE3 is the latest version of the data acquisition software MXCuBE. It is developed as a web application and runs in any recent browser. The application is built using standard web technologies and does not require any third party plugins to be installed in order to function. Being a web application, it's naturally divided into a server and client part. The communication between the client and server are made using HTTP/HTTPS and web-sockets. It's strongly recommended to use HTTPS, SSL/TLS encrypted HTTP. The traffic passes through the conventional HTTP/HTTPS ports minimizing the need for special firewall or proxy settings to get the application to work.
 
-<img align="center" src="http://mxcube3.esrf.fr/img/client-server.png" width=400>
+<img align="center" src="http://mxcube3.esrf.fr/img/client-server.png" width=300>
 
 ## Running MXCuBE3
 
