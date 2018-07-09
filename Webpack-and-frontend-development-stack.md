@@ -18,8 +18,6 @@ Base elements of MXCuBE 3 frontend development stack are:
 - [ReactJS](https://facebook.github.io/react/)
 - [classnames](https://github.com/JedWatson/classnames)
 - [Bootstrap](http://getbootstrap.com), and/or [react-bootstrap](https://react-bootstrap.github.io)
-- optional libraries, like [jQuery](http://jquery.com)
-- additional UI components/libraries, like [x-editable](https://vitalets.github.io/x-editable/)
 
 In addition, some extra libraries and tools can be useful for the best development experience:
 - [Babel](https://babeljs.io/)
