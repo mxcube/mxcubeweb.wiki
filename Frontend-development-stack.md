@@ -7,9 +7,9 @@ Base elements of MXCuBE 3 frontend development stack are:
 
 ## Babel
 
-Babel transpiles (a new word to mix 'compile' and 'transform') Javascript code written with latest coding standard (ES6 or even ES2015) to classic Javascript (ES5) that all browsers can run. This allows to use new features like the module system in today's code, without worrying about web browsers compatibility.
+Babel compiles Javascript code written with latest coding Javascript standards for instance ES6 to a Javascript version (for instance ES5) that have better support across a wide range of browsers. This allows to use new features like the module system in today's code, without worrying about web browsers compatibility.
 
-Babel ships with built-in support for JSX. It replaces completely the need for former jsx-transform.
+Babel ships with built-in support for JSX, which completely replaces the need for the former jsx-transform.
 
 ## React hot loader
 
