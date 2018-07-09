@@ -6,15 +6,13 @@ MXCuBE3 is the latest version of the data acquisition software MXCuBE. It is dev
 
 The application is started by issuing the following commands:
 
-******************
-Running the server
-******************
+### Running the server
 
-.. code-block:: bash
-
+```
    python mxcube3-server -r test/HardwareObjectsMockup.xml
+```
 
-.. code-block:: bash
+```
 2018-07-09 11:41:56,208 |queue_exec|INFO   | Module load, probably application start
 2018-07-09 11:41:56,208 |INFO   | Module load, probably application start
 2018-07-09 11:41:56,338 |HWR    |INFO   | initializing camera object
@@ -26,21 +24,19 @@ Running the server
 2018-07-09 11:41:56,503 |HWR    |INFO   | Registering function Native.queue_update_result as XML-RPC function queue_update_result
 2018-07-09 11:41:56,507 |HWR    |INFO   | Coult not initialize video from /dev/video1, error was: Cannot open video device /dev/video1, path do not exist. Make sure that the v4l2loopback kernel module is loaded (modprobe v4l2loopback). Falling back to MJPEG.
 2018-07-09 11:41:56,508 |HWR    |INFO   | MXCuBE 3 initialized, it took 0.4 seconds
+```
 
+### Running client
 
-*************
-Running client
-*************
-
-.. code-block:: bash
-
+```
    npm install
+```
 
 And then, run webpack in development mode:
 
-.. code-block:: bash
-
+```
    npm start
+```
 
 And finally, open a web browser a go to http://localhost:8090. 
 
