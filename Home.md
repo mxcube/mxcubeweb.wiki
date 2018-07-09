@@ -40,6 +40,7 @@ And then, run webpack in development mode:
 ```
 
 Open a web browser a go to http://localhost:8090. 
+
 Or for generating a production bunlde:
 
 ```
