@@ -4,7 +4,7 @@ MXCuBE3 is the latest version of the data acquisition software MXCuBE. It is dev
 
 ## Running MXCuBE3
 
-Its recommended to get a [Technical overview](https://github.com/mxcube/mxcube3/wiki/Webpack-and-frontend-development-stack) before running the application . All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the steps in running the client to build a client or to run a development version of the client
+Its recommended to get a [Technical overview](https://github.com/mxcube/mxcube3/wiki/Webpack-and-frontend-development-stack) before installing and running the application. All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the steps in running the client to build a client or to run a development version of the client
 
 ### Running the server
 
