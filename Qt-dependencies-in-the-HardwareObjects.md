@@ -1,6 +1,0 @@
-Just to keep a list of the deps to be solved at some point ...
-
-- ShapeHistory: not going to be used in the web version, kept here just in case
-- queue_entry: shapehistory import, try except for the web?
-- VideoMockup: depends on QImage
-...
