@@ -47,6 +47,7 @@ For Redhat & CentOS:
      yum install -y redis
      yum install -y gcc gcc-c++
      yum install -y npm nodejs-legacy
+     yum install -y giflib-devel
 ```
 
 *Note for Ubuntu 14.04*:
