@@ -15,49 +15,68 @@ The install instructions for version 4 can be found below.
 We recommend using conda to create an isolated environment, conda can be downloaded [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers). All Python 3.x versions 
 are supported.
 
+
+Create a folder containing both mxcube-web and mxcubecore for instance
 ```
-# Create a folder containing both mxcube-web and mxcubecore
-# for instance
 mkdir mxcube
 cd mxcube
+```
 
-# Clone mxcube-web and mxcubecore
+Clone mxcube-web and mxcubecore
+```
 git clone https://github.com/mxcube/mxcube3.git
 git clone https://github.com/mxcube/mxcubecore.git
+```
 
-# Once cloned use conda to install all the dependencies
-# the name of the environment are located at the top of the
-# file conda-envrionment.yml. This can be changed if needed.
+Once cloned use conda to install all the dependencies the name of 
+the environment are located at the top of the file conda-envrionment.yml. 
+This can be changed if needed. This will take a few minutes
 
-# This will take a few minutes
+```
 conda env create -f conda-envrionment.yml
+```
+Activate the environment
 
-# Activate the environment
+```
 conda activate mxcube
+```
 
-# To install the development and build tools for the Javascript
-# front end. The switch --legacy-peer-deps is still needed to run
-# everything correctly with the latest version of node. This switch
-# can soon be removed.
+To install the development and build tools for the Javascript
+front end. The switch --legacy-peer-deps is still needed to run
+everything correctly with the latest version of node. This switch
+can soon be removed.
 
+```
 cd mxcube3/ui
 npm install --legacy-peer-deps
+```
 
-# Once completed
-# For a production build (recommended for just exploring the application)
+Once completed
+For a production build (recommended for just exploring the application)
+
+```
 npm run build
+```
 
-# For a development build (recommended for developers)
+For a development build (recommended for developers)
+```
 npm run start
+```
 
-# Finally run the mxcube server
-# Make sure to be in the mxcube3 root folder
+Finally run the mxcube server
+Make sure to be in the mxcube3 root folder
+
+```
 ./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder ./ui/build/
+```
 
-# For the production build open your browser and navigate to localhost:8081
+For the production build open your browser and navigate to localhost:8081
+```
 google-chrome localhost:8081
+```
 
-# For the development build open your browser and navigate to localhost:3000
+For the development build open your browser and navigate to localhost:3000
+```
 google-chrome localhost:3000
 
 ```
