@@ -16,54 +16,60 @@ We recommend using conda to create an isolated environment, conda can be downloa
 are supported.
 
 
-Create a folder containing both mxcube-web and mxcubecore for instance
+**1. Create a folder containing both mxcube-web and mxcubecore for instance**
 ```
 mkdir mxcube
 cd mxcube
 ```
 
-Clone mxcube-web and mxcubecore
+**2. Clone mxcube-web and mxcubecore**
 ```
 git clone https://github.com/mxcube/mxcube3.git
 git clone https://github.com/mxcube/mxcubecore.git
 ```
 
-Once cloned use conda to install all the dependencies the name of 
-the environment are located at the top of the file conda-envrionment.yml. 
+**3. Install all the dependencies **
+The name of the environment are located at the top of the file conda-envrionment.yml. 
 This can be changed if needed. This will take a few minutes
 
 ```
 conda env create -f conda-envrionment.yml
 ```
-Activate the environment
+
+**4. Activate the environment**
 
 ```
 conda activate mxcube
 ```
+
+If you just want to test the application and not perform any development
+skip a head to point 5. On the other hand you need the complete development
+environment inorder to develop.
 
 To install the development and build tools for the Javascript
 front end. The switch --legacy-peer-deps is still needed to run
 everything correctly with the latest version of node. This switch
 can soon be removed.
 
+_**D1. Install development environment**_
+
 ```
 cd mxcube3/ui
 npm install --legacy-peer-deps
 ```
 
-Once completed
-For a production build (recommended for just exploring the application)
+_**D2. For a production build (recommended for just exploring the application)**_
 
 ```
 npm run build
 ```
 
-For a development build (recommended for developers)
+_**D3. Development build (recommended for developers)**_
 ```
 npm run start
 ```
 
-Finally run the mxcube server
+**5. Run the mxcube server**
 Make sure to be in the mxcube3 root folder
 
 ```
