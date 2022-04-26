@@ -1,4 +1,4 @@
-MXCuBE-WEB is the latest generation of the data acquisition software MXCuBE. It is developed as a web application and runs in any recent browser. The application is built using standard web technologies and does not require any third party plugins to be installed in order to function. Being a web application, it's naturally divided into a server and client part. The communication between the client and server are made using HTTP/HTTPS and web-sockets. It's strongly recommended to use HTTPS, SSL/TLS encrypted HTTP. The traffic passes through the conventional HTTP/HTTPS ports minimizing the need for special firewall or proxy settings to get the application to work.
+MXCuBE-Web is the latest generation of the data acquisition software MXCuBE. It is developed as a web application and runs in any recent browser. The application is built using standard web technologies and does not require any third party plugins to be installed in order to function. Being a web application, it's naturally divided into a server and client part. The communication between the client and server are made using HTTP/HTTPS and web-sockets. It's strongly recommended to use HTTPS, SSL/TLS encrypted HTTP. The traffic passes through the conventional HTTP/HTTPS ports minimizing the need for special firewall or proxy settings to get the application to work.
 
 <img align="center" src="http://mxcube3.esrf.fr/img/client-server.png" width=300>
 
@@ -6,7 +6,7 @@ MXCuBE-WEB is the latest generation of the data acquisition software MXCuBE. It 
 
 The underlying beamline control layer is implemented using the library [**mxcubecore**](https://github.com/mxcube/mxcubecore) previously known as [HardwareRepository](https://github.com/mxcube/HardwareRepository). The **mxcubecore** module is compatible with both MXCuBE3 also known as MXCuBE-Web and the [MXCuBE-Qt application](https://github.com/mxcube/mxcubeqt). The earlier versions of MXCuBE3 (upto 3.2.x) uses [HardwareRepository](https://github.com/mxcube/HardwareRepository) while versions after 4.x uses [**mxcubecore**](https://github.com/mxcube/mxcubecore).
 
-The install instructions for version 3 of MXCUBE-WEB can be found [here (instructions 3.x)](https://github.com/mxcube/mxcube3/wiki/Installing-MXCuBE-WEB-versions-prior-to-4.x)
+The install instructions for version 3 of MXCUBE-Web can be found [here (instructions 3.x)](https://github.com/mxcube/mxcube3/wiki/Installing-MXCuBE-WEB-versions-prior-to-4.x)
 
 The install instructions for version 4 can be found below.
 
