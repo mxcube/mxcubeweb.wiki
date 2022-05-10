@@ -29,11 +29,11 @@ git clone https://github.com/mxcube/mxcubecore.git
 ```
 
 **3. Install all the dependencies**
-The name of the environment are located at the top of the file conda-envrionment.yml. 
+The name of the environment are located at the top of the file conda-environment.yml. 
 This can be changed if needed. This will take a few minutes
 
 ```
-conda env create -f conda-envrionment.yml
+conda env create -f conda-environment.yml
 ```
 
 **4. Activate the environment**
