@@ -73,7 +73,7 @@ npm run start
 Make sure to be in the mxcube3 root folder
 
 ```
-./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder ./ui/build/
+./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder <absoulte-path (ie. /home/<user>/mxcube)>/ui/build/
 ```
 
 For the production build open your browser and navigate to localhost:8081
