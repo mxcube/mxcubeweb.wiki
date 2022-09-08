@@ -93,6 +93,6 @@ All that is needed to run the application is to start the server and point your 
 ### Running the server
 
 ```
-./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder ./ui/build/
+./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder <absoulte-path (ie. /home/<user>/mxcube)>/ui/build/
 ```
 
