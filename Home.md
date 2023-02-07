@@ -41,6 +41,11 @@ conda env create -f conda-environment.yml
 ```
 conda activate mxcube
 ```
+**5. Install remaining dependencies**
+
+```
+poetry install
+```
 
 If you just want to test the application and not perform any development
 skip a head to point 5. On the other hand you need the complete development
