@@ -16,39 +16,42 @@ We recommend using conda to create an isolated environment, conda can be downloa
 are supported.
 
 
-**1. Create a folder containing both mxcube-web and mxcubecore for instance**
+### 1. Create a folder that will contain both `mxcubeweb` and `mxcubecore`
+
 ```
 mkdir mxcube
 cd mxcube
 ```
 
-**2. Clone mxcube-web and mxcubecore**
+### 2. Clone `mxcubeweb` and `mxcubecore`
+
 ```
-git clone https://github.com/mxcube/mxcube3.git
+git clone https://github.com/mxcube/mxcubeweb.git
 git clone https://github.com/mxcube/mxcubecore.git
 ```
 
-**3. Install all the dependencies**
-The name of the environment are located at the top of the file conda-environment.yml. 
-This can be changed if needed. This will take a few minutes
+### 3. Create the Conda environment `mxcube`
+
+The name of the environment is located at the top of the file `conda-environment.yml`. This can be changed if needed. The installation of the dependencies in the environement will take a few minutes.
 
 ```
 conda env create -f conda-environment.yml
 ```
 
-**4. Activate the environment**
+### 4. Activate the environment
 
 ```
 conda activate mxcube
 ```
-**5. Install remaining dependencies**
+
+### 5. Install remaining dependencies
 
 ```
 poetry install
 ```
 
 If you just want to test the application and not perform any development
-skip a head to point 5. On the other hand you need the complete development
+skip a head to point 6. On the other hand you need the complete development
 environment inorder to develop.
 
 To install the development and build tools for the Javascript
@@ -56,25 +59,27 @@ front end. The switch --legacy-peer-deps is still needed to run
 everything correctly with the latest version of node. This switch
 can soon be removed.
 
-_**D1. Install development environment**_
+#### D1. Install development environment
 
 ```
 cd mxcube3/ui
 npm install --legacy-peer-deps
 ```
 
-_**D2. For a production build (recommended for just exploring the application)**_
+#### D2. For a production build (recommended for just exploring the application)
 
 ```
 npm run build
 ```
 
-_**D3. Development build (recommended for developers)**_
+#### D3. Development build (recommended for developers)
+
 ```
 npm run start
 ```
 
-**5. Run the mxcube server**
+### 6. Run the mxcube server
+
 Make sure to be in the mxcube3 root folder
 
 ```
@@ -93,6 +98,7 @@ google-chrome localhost:3000
 ```
 
 ## Running MXCuBE3
+
 All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the steps in running the client to build a client or to run a development version of the client
 
 ### Running the server
@@ -100,4 +106,3 @@ All that is needed to run the application is to start the server and point your 
 ```
 ./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder <absoulte-path (ie. /home/<user>/mxcube)>/ui/build/
 ```
-
