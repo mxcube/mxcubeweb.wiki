@@ -51,22 +51,17 @@ poetry install
 ```
 
 If you just want to test the application and not perform any development
-skip a head to point 6. On the other hand you need the complete development
-environment inorder to develop.
-
-To install the development and build tools for the Javascript
-front end. The switch --legacy-peer-deps is still needed to run
-everything correctly with the latest version of node. This switch
-can soon be removed.
+skip a head to point 6. Otherwise, you need the complete development
+environment in order to develop.
 
 #### D1. Install development environment
 
 ```
 cd mxcube3/ui
-npm install --legacy-peer-deps
+npm install
 ```
 
-#### D2. For a production build (recommended for just exploring the application)
+#### D2. Production build (recommended for just exploring the application)
 
 ```
 npm run build
