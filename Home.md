@@ -23,9 +23,8 @@ git clone https://github.com/mxcube/mxcubeweb.git
 git clone https://github.com/mxcube/mxcubecore.git
 ```
 
-### 3. Create Conda environment `mxcubeweb` using the conda environment file in mxcubeweb
-
-The installation of the dependencies in the environment takes a few minutes.
+### 3. Create Conda environment `mxcubeweb`
+Create Conda environment `mxcubeweb` using the conda environment file in mxcubeweb. The installation of the dependencies in the environment takes a few minutes.
 
 The name of the environment is located at the top of file `conda-environment.yml`. It can be changed from the command line with `--name <env-name>`.
 
