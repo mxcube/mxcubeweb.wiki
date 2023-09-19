@@ -58,11 +58,14 @@ npm run build
 
 ### 7. Running the application (server)
 ```
-# The paths passed needs to be the full path to the HardwareObjectsMockup.xml
+# The paths passed below needs to be the full path to the HardwareObjectsMockup.xml
 # and build directories.
-mxcubeweb-server -r /tmp/mxcube/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder /tmp/mxcube/mxcubeweb/ui/build/ -L debug
+mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
 ```
 
-## Running MXCuBE-WEB
+### 8. Running the MXCuBE-WEB front-end
 
-All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
+All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The test username is idtest0 and the password can be any string i.e "test". The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
+
+### 9. Installing MXCUBE-WEB for development
+WIP
