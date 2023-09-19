@@ -4,20 +4,13 @@ MXCuBE-Web is the latest generation of the data acquisition software MXCuBE. It 
 
 ## HardwareRepository and mxcubecore
 
-The underlying beamline control layer is implemented using the library [**mxcubecore**](https://github.com/mxcube/mxcubecore) previously known as [HardwareRepository](https://github.com/mxcube/HardwareRepository). The **mxcubecore** module is compatible with both MXCuBE3 also known as MXCuBE-Web and the [MXCuBE-Qt application](https://github.com/mxcube/mxcubeqt). The earlier versions of MXCuBE3 (upto 3.2.x) uses [HardwareRepository](https://github.com/mxcube/HardwareRepository) while versions after 4.x uses [**mxcubecore**](https://github.com/mxcube/mxcubecore).
-
-The install instructions for version 3 of MXCUBE-Web can be found [here (instructions 3.x)](https://github.com/mxcube/mxcube3/wiki/Installing-MXCuBE-WEB-versions-prior-to-4.x)
-
-The install instructions for version 4 can be found below.
+The underlying beamline control layer is implemented using the library [**mxcubecore**](https://github.com/mxcube/mxcubecore) previously known as [HardwareRepository](https://github.com/mxcube/HardwareRepository). The **mxcubecore** module is compatible with both MXCuBE-WEB the [MXCuBE-Qt application](https://github.com/mxcube/mxcubeqt).
 
 ## Installing using conda
 
-We recommend using conda to create an isolated environment, conda can be downloaded [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers). All Python 3.x versions 
-are supported.
-
+We recommend using conda to create an isolated environment, conda can be downloaded [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers).
 
 ### 1. Create a folder that will contain both `mxcubeweb` and `mxcubecore`
-
 ```
 mkdir mxcube
 cd mxcube
@@ -30,15 +23,18 @@ git clone https://github.com/mxcube/mxcubeweb.git
 git clone https://github.com/mxcube/mxcubecore.git
 ```
 
-### 3. Create Conda environment `mxcubeweb`
-
-```
-conda env create -f conda-environment.yml
-```
+### 3. Create Conda environment `mxcubeweb` using the conda environment file in mxcubeweb
 
 The installation of the dependencies in the environment takes a few minutes.
 
 > The name of the environment is located at the top of file `conda-environment.yml`. It can be changed from the command line with `--name <env-name>`.
+
+```
+cd mxcubeweb
+conda env create -f conda-environment.yml
+# or (to pass a different name)
+conda env create -f conda-environment.yml --name another_name
+```
 
 ### 4. Activate the environment
 
@@ -52,54 +48,21 @@ conda activate mxcubeweb
 poetry install
 ```
 
-If you just want to test the application and not perform any development
-skip a head to point 6. Otherwise, you need the complete development
-environment in order to develop.
-
-#### D1. Install development environment
+### 6. Install front-end dependencies and build the UI
 
 ```
-cd mxcube3/ui
-npm install
-```
-
-#### D2. Production build (recommended for just exploring the application)
-
-```
+npm install --legacy-peer-deps
+# (NB --legacy-peer-deps is for the moment needed for the testing library Cypress)
 npm run build
 ```
 
-#### D3. Development build (recommended for developers)
-
+### 7. Running the application (server)
 ```
-npm run start
-```
-
-### 6. Run the mxcube server
-
-Make sure to be in the mxcube3 root folder
-
-```
-./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder <absoulte-path (ie. /home/<user>/mxcube)>/ui/build/
+# The paths passed needs to be the full path to the HardwareObjectsMockup.xml
+# and build directories.
+mxcubeweb-server -r /tmp/mxcube/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder /tmp/mxcube/mxcubeweb/ui/build/ -L debug
 ```
 
-For the production build open your browser and navigate to localhost:8081
-```
-google-chrome localhost:8081
-```
+## Running MXCuBE-WEB
 
-For the development build open your browser and navigate to localhost:3000
-```
-google-chrome localhost:3000
-
-```
-
-## Running MXCuBE3
-
-All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the steps in running the client to build a client or to run a development version of the client
-
-### Running the server
-
-```
-./mxcube3-server -r test/HardwareObjectsMockup.xml/ --static-folder <absoulte-path (ie. /home/<user>/mxcube)>/ui/build/
-```
+All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
