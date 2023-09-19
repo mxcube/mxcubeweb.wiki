@@ -114,7 +114,7 @@ cd mxcubeweb
 pytest
 ```
 
-The output should look something like the following:
+_The output should look something like the following:_
 ![image](https://github.com/mxcube/mxcubeweb/assets/4331447/379fa92e-566b-47e5-8522-cacfa9f8de2d)
 
 #### 9.2 Running the front-end development server
@@ -141,8 +141,13 @@ npm run --prefix ./ui e2e
 
 ```
 
-This should give a result looking something like:
+_This should give a result looking something like:_
 ![image](https://github.com/mxcube/mxcubeweb/assets/4331447/e3d0eda7-caa1-44c2-9791-05ef482b81ad)
+
+
+#### 9.5 Ready to develop
+Use your favorite editor to start working with the code. Read the [contributing guidelines](https://github.com/mxcube/mxcubeweb/blob/develop/CONTRIBUTING.md) and check that linting tools are setup correctly. There are settings [files](https://github.com/mxcube/mxcubeweb/tree/develop/.vscode) for visual studio code in the repository.
+
 
 
 
