@@ -58,6 +58,12 @@ npm run build
 
 ### 7. Running the application (server)
 ```
+# Start redis-server (if not already running)
+# Open a new terminal:
+conda activate mxcubeweb
+redis-server
+
+# In the previous terminal:
 # The paths passed below needs to be the full path to the HardwareObjectsMockup.xml
 # and build directories.
 mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
