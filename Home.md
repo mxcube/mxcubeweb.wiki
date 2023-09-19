@@ -68,6 +68,9 @@ redis-server
 mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
 ```
 
+_Running the above should give something similar to_
+![mxcube-backend](https://github.com/mxcube/mxcubeweb/assets/4331447/33c01fd3-14fe-4437-a2d2-6525e739f9b3)
+
 ### 8. Running the MXCuBE-WEB front-end
 
 All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). 
