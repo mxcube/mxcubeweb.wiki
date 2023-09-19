@@ -90,6 +90,7 @@ conda activate mxcubeweb
 
 # To install the additional dependencies run:
 conda env update --file conda-environment-dev.yml
+```
 
 Its recommended to install mxcubeweb and mxcubecore as links to be able to add breakpoints and debug the application easier.
 This can be done with `pip`.
@@ -120,7 +121,9 @@ The output should look something like the following:
 The front end development server, webpack development server, listens to changes on the filesystem and builds (re-builds) the UI when a change is made. This makes it very easy and fast to see how a change effects the UI and makes debugging alot easier. The developmen server listens on port **3000**
 
 ```
-# The front-end needs the backend to run so before starting the development server open a new terminal and run (as in step 7):
+# The front-end needs the backend to run so before starting the 
+# development server open a new terminal and run (as in step 7):
+
 conda activate mxcubeweb
 mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
 
