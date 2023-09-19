@@ -132,3 +132,17 @@ npm run start
 ```
 
 The above will automatically open a browser with the URL: http://localhost:3000
+
+#### 9.4 Running the end to end (e2e) tests
+
+```
+# Keep the backend running, and issue in the mxcubeweb root:
+npm run --prefix ./ui e2e
+
+```
+
+This should give a result looking something like:
+![image](https://github.com/mxcube/mxcubeweb/assets/4331447/e3d0eda7-caa1-44c2-9791-05ef482b81ad)
+
+
+
