@@ -70,7 +70,12 @@ mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --stat
 
 ### 8. Running the MXCuBE-WEB front-end
 
-All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). The test username is idtest0 and the password can be any string i.e "test". The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
+All that is needed to run the application is to start the server and point your browser to http://localhost:8081, which will serve the prebuilt client (if any). 
+
+_The test username is **idtest0** and the password can be any string i.e **"test"**._
+![mxcube-login](https://github.com/mxcube/mxcubeweb/assets/4331447/a29f9c55-a4e1-474e-89cc-854f1c3c24d8)
+
+The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
 
 ### 9. Installing MXCUBE-WEB for development
 WIP
