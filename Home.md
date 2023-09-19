@@ -85,12 +85,24 @@ Please read the [contributing guidelines](https://github.com/mxcube/mxcubeweb/bl
 
 The additional tools for development are in the conda-environment-dev.yml file, the environment created above needs to be updated with this.
 ```
-#make sure the environment created above is activated
+# Make sure the environment created above is activated
 conda activate mxcubeweb
 
 # To install the additional dependencies run:
 conda env update --file conda-environment-dev.yml
+
+Its recommended to install mxcubeweb and mxcubecore as links to be able to add breakpoints and debug the application easier.
+This can be done with `pip`.
+
 ```
+# In the project root of mxcubeweb (please note that the . (period) is important):
+pip install -e .
+
+# In the project root of mxcubecore:
+pip install -e .
+```
+The above makes it possible to add break points directly in the "checked out code"
+
 #### 9.1 Running tests
 
 The tests are located in the test folder and are executed with `pytest`
@@ -104,3 +116,16 @@ pytest
 The output should look something like the following:
 ![image](https://github.com/mxcube/mxcubeweb/assets/4331447/379fa92e-566b-47e5-8522-cacfa9f8de2d)
 
+#### 9.2 Running the front-end development server
+The front end development server, webpack development server, listens to changes on the filesystem and builds (re-builds) the UI when a change is made. This makes it very easy and fast to see how a change effects the UI and makes debugging alot easier. The developmen server listens on port **3000**
+
+```
+# The front-end needs the backend to run so before starting the development server open a new terminal and run (as in step 7):
+conda activate mxcubeweb
+mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
+
+# Enter the `ui` folder and issue:
+npm run start
+```
+
+The above will automatically open a browser with the URL: http://localhost:3000
