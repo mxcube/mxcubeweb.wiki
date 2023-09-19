@@ -81,4 +81,26 @@ _The test username is **idtest0** and the password can be any string i.e **"test
 The client is not built if nothing appears or you get a "404 page not found" error when browsing localhost:8081. Follow the instructions in step 6 "Install front-end dependencies and build the UI" to build a client .
 
 ### 9. Installing MXCUBE-WEB for development
-WIP
+Please read the [contributing guidelines](https://github.com/mxcube/mxcubeweb/blob/develop/CONTRIBUTING.md) before getting started with the development.
+
+The additional tools for development are in the conda-environment-dev.yml file, the environment created above needs to be updated with this.
+```
+#make sure the environment created above is activated
+conda activate mxcubeweb
+
+# To install the additional dependencies run:
+conda env update --file conda-environment-dev.yml
+```
+#### 9.1 Running tests
+
+The tests are located in the test folder and are executed with `pytest`
+
+```
+# Run pytest In the root of the mxcubeweb directory
+cd mxcubeweb
+pytest
+```
+
+The output should look something like the following:
+![image](https://github.com/mxcube/mxcubeweb/assets/4331447/379fa92e-566b-47e5-8522-cacfa9f8de2d)
+
