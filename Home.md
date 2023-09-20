@@ -63,9 +63,9 @@ conda activate mxcubeweb
 redis-server
 
 # In the previous terminal:
-# The paths passed below needs to be the full path to the HardwareObjectsMockup.xml
-# and build directories.
-mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
+# The paths passed below needs to be the full path (thats why there is an extra `$(pwd)` in the command below) 
+# to the HardwareObjectsMockup.xml and build directories.
+mxcubeweb-server -r $(pwd)/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder $(pwd)/mxcubeweb/ui/build/ -L debug
 ```
 
 _Running the above should give something similar to_
@@ -125,7 +125,7 @@ The front end development server, webpack development server, listens to changes
 # development server open a new terminal and run (as in step 7):
 
 conda activate mxcubeweb
-mxcubeweb-server -r <full path>/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder <full path>/mxcubeweb/ui/build/ -L debug
+mxcubeweb-server -r $(pwd)/mxcubeweb/test/HardwareObjectsMockup.xml/ --static-folder $(pwd)/mxcubeweb/ui/build/ -L debug
 
 # Enter the `ui` folder and issue:
 npm run start
