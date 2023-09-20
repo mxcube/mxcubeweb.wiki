@@ -102,7 +102,10 @@ pip install -e .
 # In the project root of mxcubecore:
 pip install -e .
 ```
-The above makes it possible to add break points directly in the "checked out code"
+
+The above makes it possible to add break points directly in the "checked out code".
+
+Before running any test, make sure that the local *Redis* server is running. For example with the `mxcubeweb` *conda* environment activated in a terminal, run the `redis-server` command.
 
 #### 9.1 Running tests
 
