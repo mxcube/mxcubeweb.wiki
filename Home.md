@@ -118,7 +118,7 @@ _The output should look something like the following:_
 ![image](https://github.com/mxcube/mxcubeweb/assets/4331447/379fa92e-566b-47e5-8522-cacfa9f8de2d)
 
 #### 9.2 Running the front-end development server
-The front end development server, webpack development server, listens to changes on the filesystem and builds (re-builds) the UI when a change is made. This makes it very easy and fast to see how a change effects the UI and makes debugging alot easier. The developmen server listens on port **3000**
+The front end development server, webpack development server, listens to changes on the filesystem and builds (re-builds) the UI when a change are made. This makes it very easy and fast to see how a change effects the UI and makes debugging alot easier. The developmen server listens on port **3000**
 
 ```
 # The front-end needs the backend to run so before starting the 
