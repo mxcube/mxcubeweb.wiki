@@ -45,14 +45,14 @@ conda activate mxcubeweb
 
 ```
 poetry install
+npm install --global pnpm@8
 ```
 
 ### 6. Install front-end dependencies and build the UI
 
 ```
-npm install --legacy-peer-deps
-# (NB --legacy-peer-deps is for the moment needed for the testing library Cypress)
-npm run build
+pnpm --prefix ui install
+pnpm --prefix ui build
 ```
 
 ### 7. Running the application (server)
