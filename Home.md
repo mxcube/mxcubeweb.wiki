@@ -45,7 +45,6 @@ conda activate mxcubeweb
 
 ```
 poetry install
-npm install --global pnpm@8
 ```
 
 ### 6. Install front-end dependencies and build the UI
