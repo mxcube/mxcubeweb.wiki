@@ -278,3 +278,42 @@ export function sendHumidity(humidity) {
 }
 
 ```
+## Exercise 5. New React component from scratch
+
+```
+import React from 'react';
+import { Button } from 'react-bootstrap';
+
+function NewComponent(props) {
+  return (
+    <div>
+      <Button
+        variant="danger"
+        onClick={() => props.sendCurrentPhase('Transfer')}
+      >
+        boo
+      </Button>
+      <h1>Hello, {props.name}</h1>
+    </div>
+  );
+}
+
+export default NewComponent;
+
+```
+
+and in BeamlineSetupContainer.jsx add the following lines:
+```
+import NewComponent from '../components/NewComponent/NewComponent';
+.
+.
+// in the render method:
+```
+          <Nav className="me-3">
+            <NewComponent
+              name={
+                this.props.beamline.hardwareObjects['diffractometer.phi'].value
+              }
+              sendCurrentPhase={this.props.sampleViewActions.sendCurrentPhase}
+            />
+```
