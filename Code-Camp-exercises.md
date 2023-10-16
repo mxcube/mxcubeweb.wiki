@@ -5,7 +5,8 @@ Useful links:
 - React developers tools: [extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) and [usage](https://react.dev/learn/react-developer-tools)
 - Redux developers tools: [extension](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) and [usage](https://github.com/reduxjs/redux-devtools)
 - Swagger link once mxcube web is running: http://localhost:8081/apidoc/swagger/
-How to debug, swagger api, browser console…
+
+
 <img width="1122" alt="swagger" src="https://github.com/mxcube/mxcubeweb/assets/12758327/744c89dd-8ea3-4f05-a270-e11de8117094">
 
 
