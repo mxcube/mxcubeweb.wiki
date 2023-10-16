@@ -280,6 +280,8 @@ export function sendHumidity(humidity) {
 ```
 ## Exercise 5. New React component from scratch
 
+This shows how to create and use a minimal component, don't pay too much attention to the functionality.
+
 ```
 import React from 'react';
 import { Button } from 'react-bootstrap';
