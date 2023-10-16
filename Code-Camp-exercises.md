@@ -307,8 +307,9 @@ and in BeamlineSetupContainer.jsx add the following lines:
 import NewComponent from '../components/NewComponent/NewComponent';
 .
 .
+
 // in the render method:
-```
+
           <Nav className="me-3">
             <NewComponent
               name={
