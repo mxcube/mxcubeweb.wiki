@@ -1,3 +1,14 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date documentation can be found at:
+>
+> <https://mxcubecore.readthedocs.io/>
+
+
+***
+
+
 Extend the existing messaging system to the web. Flask-socketIO (websockets) can be used to send the pydispatcher’s signals to Javascript functions. It is also possible to define different namespaces over a single websocket. Flask-SocketIO transparently downgrades itself for older browsers that don’t have WebSocket, SocketIO emulates the connection using one of the older solutions, the best one available for each given client.
 
 Two kind of signals:
