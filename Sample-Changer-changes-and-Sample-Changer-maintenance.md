@@ -1,3 +1,12 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date page can be found at:
+>
+> <https://mxcubeweb.readthedocs.io/en/latest/dev/sample-changer-changes-and-maintenance.html>
+
+***
+
 A new commit just proposed (August 2017) introduces a number of changes to the existing support for SampleChanger in mxcube3 and introduces support for "maintenance" commands.  This note explains the motivation and some details about this implementation:
 
 Changes in support for SampleChanger
