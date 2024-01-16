@@ -1,3 +1,14 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date documentation can be found at:
+>
+> <https://mxcubecore.readthedocs.io/>
+
+
+***
+
+
 This page describes the steps required to install and launch MXCuBE-WEB.
 
 ## Automated install
