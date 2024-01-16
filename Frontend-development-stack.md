@@ -1,3 +1,12 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date documentation can be found at:
+>
+> <https://mxcubecore.readthedocs.io/>
+
+***
+
 Base elements of MXCuBE 3 frontend development stack are:
 - [Webpack](https://webpack.js.org/)
 - [ReactJS](https://facebook.github.io/react/)
