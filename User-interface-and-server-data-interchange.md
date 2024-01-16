@@ -1,3 +1,14 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date documentation can be found at:
+>
+> <https://mxcubecore.readthedocs.io/>
+
+
+***
+
+
 Define the structure of the messages (a dictionary) to be exchanged and provide a common api for both the backend and the interface.
 
 As a preliminary draft:
