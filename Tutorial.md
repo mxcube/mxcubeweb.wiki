@@ -1,3 +1,14 @@
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date page can be found at:
+>
+> <https://mxcubeweb.readthedocs.io/en/latest/dev/tutorial.html>
+
+
+***
+
+
 ## Exercise 1.	Setup environment
 Launch web ui, login and play... 
 
